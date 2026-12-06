@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЛР №14 — DOM і події</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Лабораторна робота №14</h1>
+    <p class="subtitle">DOM та обробка подій користувача</p>
+
+    <!-- Завдання 2: кнопка змінює заголовок -->
+    <section class="block">
+      <span class="badge">Завдання 2</span>
+      <h2 id="heading">Цей заголовок ще ніхто не чіпав</h2>
+      <button id="changeBtn" type="button">Змінити текст</button>
+    </section>
+
+    <!-- Завдання 3: привітання з перевіркою введеного імені -->
+    <section class="block">
+      <span class="badge">Завдання 3</span>
+      <label for="userName">Як вас звати?</label>
+      <input id="userName" type="text" placeholder="Наприклад, Владислав" autocomplete="off">
+      <div class="row">
+        <button id="helloBtn" type="button">Привітатися</button>
+        <button id="resetBtn" type="button" class="ghost">Очистити</button>
+      </div>
+      <p id="output" class="output" role="status"></p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
